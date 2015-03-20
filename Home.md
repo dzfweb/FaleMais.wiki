@@ -1,7 +1,7 @@
-**Aplicação:	FaleMais.App **
-**Autor:    	Douglas Zanco Franco**
-**Website:		www.dzfweb.com.br**
-**E-mail:		douglas.franco@dzfweb.com.br**
+FaleMais.App
+Autor: Douglas Zanco Franco
+Site: http://www.dzfweb.com.br
+E-mail: douglas.franco@dzfweb.com.br
 ------------------------------------
 
 Live Preview: [http://www.dzfweb.com.br/projetos/clientes/vizir/Telzir/](http://www.dzfweb.com.br/projetos/clientes/vizir/Telzir/)
